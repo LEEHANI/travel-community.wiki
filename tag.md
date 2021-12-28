@@ -1,8 +1,11 @@
 # 태그 등록 
+- 예시
+<img width="914" alt="스크린샷 2021-12-28 오후 5 08 32" src="https://user-images.githubusercontent.com/22049922/147543848-ad8f175a-40f7-478f-9a30-7d6666faa46a.png">
+
 - `#git`, `#gitgub`, `#테스트` 
 - 허용 글자 길이?
 - 허용 갯수?
-<img width="914" alt="스크린샷 2021-12-28 오후 5 08 32" src="https://user-images.githubusercontent.com/22049922/147543848-ad8f175a-40f7-478f-9a30-7d6666faa46a.png">
+
 ## 고려 사항
 - user1이 `git`를 태그로 등록했다. user2가 git을 태그로 등록하려 한다면? 기존에 태그를 조회해서 fk만 맺을것인가?
 
