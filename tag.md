@@ -17,6 +17,7 @@ https://ovenapp.io/project/nnroRhki53lMmZeeFtBcHN7fEkfSuNT1#ciRot
 
 ### 고려 사항
 - 리스트 조회에서도 태그가 나올건지?
+  + 나온다면 태그를 몇개까지 나오게 할건지?
 
 ## 태그 클릭 시 
 <img width="996" alt="스크린샷 2021-12-28 오후 5 15 06" src="https://user-images.githubusercontent.com/22049922/147544451-fe25996a-6a54-40bb-b025-4b768350d8ea.png">
