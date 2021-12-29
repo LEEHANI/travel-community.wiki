@@ -6,8 +6,9 @@ https://ovenapp.io/project/nnroRhki53lMmZeeFtBcHN7fEkfSuNT1#ciRot
 
 
 - `#`으로 등록. `#git`, `#gitgub`, `#테스트` 
-- 허용 글자 길이?
-- 허용 갯수?
+- 허용 글자 길이? 50자
+- 허용 갯수? 20
+- 같은 태그 등록시 1개로 등록
 
 ### 고려 사항
 - user1이 `git`를 태그로 등록했다. user2가 `git`을 태그로 등록하려 한다면? 기존에 태그를 조회해서 fk만 맺을것인가?
